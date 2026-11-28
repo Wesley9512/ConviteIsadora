@@ -9,7 +9,7 @@
 <button id="mus" aria-label="Música">♪</button>
 
 <section class="hero">
-<div class="crest script">Isadora</div>
+<div class="crest script">I</div>
 <img class="photo" src="img/foto1.jpg" alt="Isadora de vestido rosa na ponte">
 <p class="msg rv">Planejada por Deus, guardada e abençoada por Ele!</p>
 <h2 class="script rv">Isadora</h2>
@@ -32,9 +32,22 @@
 <p class="sans" style="font-size:.7rem">Ecopark Eventos DF</p>
 <p style="margin-top:.8rem;font-size:1.15rem">Chácara 9, Conjunto A, Lote 55/57<br>Colônia Agrícola 26 de Setembro<br>Taguatinga – DF · CEP 72155-000</p>
 <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Nap9aLU916hpw7ot8">📍 Como chegar</a>
-<a class="btn o" target="_blank" rel="noopener" href="https://wa.me/5561984749969?text=Ol%C3%A1!%20Confirmo%20minha%20presen%C3%A7a%20nos%2015%20anos%20da%20Isadora%20%F0%9F%A6%8B">✔ Confirmar presença</a></div>
+<button class="btn o" id="rsvpBtn" type="button">✔ Confirmar presença</button></div>
 </div></section>
 
 <section class="rv" style="padding-bottom:5rem"><p class="script" style="font-size:2.6rem">Sua presença será o meu maior presente</p><p class="sans" style="margin-top:.8rem;font-size:.65rem">Isadora · 12.12.2026</p></section>
 
+
+<div id="rsvp" class="modal" aria-hidden="true"><div class="box">
+<button class="x" id="rsvpX" type="button" aria-label="Fechar">×</button>
+<p class="sans">Confirmar presença</p><h3 class="script" style="font-size:2.6rem">Isadora · 15 anos</h3>
+<label for="nome">Seu nome completo</label>
+<input id="nome" type="text" placeholder="Digite seu nome" autocomplete="name">
+<label>Quantas pessoas irão com você?</label>
+<div class="step"><button type="button" id="menos">−</button><b id="qtd">0</b><button type="button" id="mais">+</button></div>
+<div id="nomes"></div>
+<p id="erro" class="erro"></p>
+<p class="tot">Total de convidados: <b id="tot">1</b></p>
+<button class="btn" id="enviar" type="button" style="border:0;cursor:pointer">Enviar pelo WhatsApp</button>
+</div></div>
 <script src="script.js"></script></body></html>

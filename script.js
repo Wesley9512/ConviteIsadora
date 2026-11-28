@@ -20,3 +20,35 @@ function music(s){try{if(s){ac=ac||new (window.AudioContext||window.webkitAudioC
 document.getElementById('mus').textContent=on?'♪':'🔇'}
 document.getElementById('intro').onclick=function(){this.classList.add('off');music(true)};
 document.getElementById('mus').onclick=()=>music(!on);
+
+/* Confirmação de presença */
+const $=id=>document.getElementById(id);
+const MAX=10;let qtd=0;
+const WHATS='5561984749969';
+function modal(s){$('rsvp').classList.toggle('on',s);$('rsvp').setAttribute('aria-hidden',!s)}
+function desenha(){
+  const box=$('nomes'),vals=[...box.querySelectorAll('input')].map(i=>i.value);
+  box.innerHTML='';
+  for(let i=0;i<qtd;i++){
+    const l=document.createElement('label');l.textContent='Nome do acompanhante '+(i+1);
+    const inp=document.createElement('input');inp.type='text';inp.placeholder='Nome completo';inp.value=vals[i]||'';
+    box.append(l,inp);
+  }
+  $('qtd').textContent=qtd;$('tot').textContent=qtd+1;
+}
+$('rsvpBtn').onclick=()=>modal(true);
+$('rsvpX').onclick=()=>modal(false);
+$('rsvp').onclick=e=>{if(e.target===$('rsvp'))modal(false)};
+$('mais').onclick=()=>{if(qtd<MAX){qtd++;desenha()}};
+$('menos').onclick=()=>{if(qtd>0){qtd--;desenha()}};
+$('enviar').onclick=()=>{
+  const nome=$('nome').value.trim();
+  const acomp=[...$('nomes').querySelectorAll('input')].map(i=>i.value.trim());
+  if(!nome){$('erro').textContent='Por favor, digite seu nome.';$('nome').focus();return}
+  if(acomp.some(n=>!n)){$('erro').textContent='Preencha o nome de todos os acompanhantes.';return}
+  $('erro').textContent='';
+  let msg='Olá! Confirmo presença nos 15 anos da Isadora 🦋\n\nNome: '+nome+'\nTotal de pessoas: '+(acomp.length+1);
+  if(acomp.length)msg+='\n\nAcompanhantes:\n'+acomp.map((n,i)=>(i+1)+'. '+n).join('\n');
+  window.open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(msg),'_blank');
+  modal(false);
+};
