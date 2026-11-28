@@ -1,76 +1,40 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
+<html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>15 anos da Isadora – Convite</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<title>Isadora · 15 anos</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="fx"></div>
+<div id="intro"><p class="sans">Você recebeu um convite</p><div class="script">Isadora</div><div class="seal">✉</div><p class="sans">Toque para abrir</p></div>
+<button id="mus" aria-label="Música">♪</button>
 
-<header class="hero">
-  <img src="img/foto-1.jpg" alt="Isadora de vestido rosa pink sobre uma ponte de madeira no jardim">
-  <p class="num" aria-hidden="true">15</p>
-  <div class="txt">
-    <p class="pre">Você é meu convidado especial para os 15 anos da</p>
-    <h1>Isadora</h1>
-    <p class="when">Sábado, 12 de dezembro de 2026 às 20h30</p>
-    <a class="btn go" href="#presenca">Confirmar presença</a>
-  </div>
-</header>
-
-<section>
-  <h2>Falta pouco</h2>
-  <div class="count" id="count">
-    <div><b id="d">0</b><span>dias</span></div>
-    <div><b id="h">0</b><span>horas</span></div>
-    <div><b id="m">0</b><span>minutos</span></div>
-    <div><b id="s">0</b><span>segundos</span></div>
-  </div>
+<section class="hero">
+<div class="crest script">Isadora</div>
+<img class="photo" src="img/foto1.jpg" alt="Isadora de vestido rosa na ponte">
+<p class="msg rv">Planejada por Deus, guardada e abençoada por Ele!</p>
+<h2 class="script rv">Isadora</h2>
+<p class="sans rv">15 anos</p>
+<p class="msg rv">Você está convidado para a festa de 15 anos da Isadora, uma noite encantada, cheia de magia e diversão!</p>
 </section>
 
-<section>
-  <h2>Um recado</h2>
-  <div class="recado">
-    <p>Esse é um dia que eu sempre sonhei, e ele só fica completo com as pessoas que fazem parte da minha história. Será uma honra ter você comigo para dançar, rir e guardar boas lembranças.</p>
-    <div class="arco"><img src="img/foto-2.jpg" alt="Isadora apoiada no corrimão da ponte, de vestido rosa pink e tiara de pérolas" loading="lazy"></div>
-  </div>
+<section class="rv">
+<div class="date sans">Sábado · Dezembro · 2026<b>12</b>às 20h30</div>
+<div class="cd"><div><b id="d">0</b><span>dias</span></div><div><b id="h">0</b><span>horas</span></div><div><b id="m">0</b><span>min</span></div><div><b id="s">0</b><span>seg</span></div></div>
+<p class="msg" id="cdmsg">Faltam poucos dias para a nossa festa!</p>
 </section>
 
-<section>
-  <h2>Onde e quando</h2>
-  <dl>
-    <div class="row"><dt>Data</dt><dd>Sábado, 12 de dezembro de 2026</dd></div>
-    <div class="row"><dt>Horário</dt><dd>20h30</dd></div>
-    <div class="row"><dt>Local</dt><dd>Castelo Forte Edna Ecopark Eventos DF<br>Chácara 9, Conjunto A, Lote 55/57, Colônia Agrícola 26 de Setembro<br>Taguatinga – DF, 72155-000<br><a class="link" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Nap9aLU916hpw7ot8">Abrir no mapa</a></dd></div>
-  </dl>
+<section class="rv">
+<img class="photo" src="img/foto2.jpg" alt="Isadora caminhando na ponte" style="border-radius:24px 24px 200px 200px">
 </section>
 
-<section id="presenca">
-  <h2>Confirme sua presença</h2>
-  <p class="msg">Sua resposta chega direto no meu WhatsApp.</p>
-  <form id="rsvp">
-    <label>Seu nome
-      <input id="fn" required autocomplete="name" placeholder="Nome e sobrenome">
-    </label>
-    <label>Você vai?
-      <select id="fv"><option>Sim, estarei lá</option><option>Infelizmente não poderei ir</option></select>
-    </label>
-    <label>Quantas pessoas (contando com você)?
-      <select id="fq"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
-    </label>
-    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
-    <p class="note">Vai abrir o WhatsApp com a mensagem pronta. É só enviar.</p>
-  </form>
-</section>
+<section class="rv"><div class="card">
+<p class="sans">Local</p><h3 class="script" style="font-size:2.4rem">Castelo Forte Edna</h3>
+<p class="sans" style="font-size:.7rem">Ecopark Eventos DF</p>
+<p style="margin-top:.8rem;font-size:1.15rem">Chácara 9, Conjunto A, Lote 55/57<br>Colônia Agrícola 26 de Setembro<br>Taguatinga – DF · CEP 72155-000</p>
+<div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Nap9aLU916hpw7ot8">📍 Como chegar</a>
+<a class="btn o" target="_blank" rel="noopener" href="https://wa.me/5561984749969?text=Ol%C3%A1!%20Confirmo%20minha%20presen%C3%A7a%20nos%2015%20anos%20da%20Isadora%20%F0%9F%A6%8B">✔ Confirmar presença</a></div>
+</div></section>
 
-<footer>
-  <p class="big">Te espero lá!</p>
-  <p>Com carinho, Isadora</p>
-</footer>
+<section class="rv" style="padding-bottom:5rem"><p class="script" style="font-size:2.6rem">Sua presença será o meu maior presente</p><p class="sans" style="margin-top:.8rem;font-size:.65rem">Isadora · 12.12.2026</p></section>
 
-<script src="script.js"></script>
-</body>
-</html>
+<script src="script.js"></script></body></html>
