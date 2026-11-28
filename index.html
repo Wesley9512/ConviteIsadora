@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>15 anos da Isadora – Convite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/foto-1.jpg" alt="Isadora de vestido rosa pink sobre uma ponte de madeira no jardim">
+  <p class="num" aria-hidden="true">15</p>
+  <div class="txt">
+    <p class="pre">Você é meu convidado especial para os 15 anos da</p>
+    <h1>Isadora</h1>
+    <p class="when">Sábado, 12 de dezembro de 2026 às 20h30</p>
+    <a class="btn go" href="#presenca">Confirmar presença</a>
+  </div>
+</header>
+
+<section>
+  <h2>Falta pouco</h2>
+  <div class="count" id="count">
+    <div><b id="d">0</b><span>dias</span></div>
+    <div><b id="h">0</b><span>horas</span></div>
+    <div><b id="m">0</b><span>minutos</span></div>
+    <div><b id="s">0</b><span>segundos</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Um recado</h2>
+  <div class="recado">
+    <p>Esse é um dia que eu sempre sonhei, e ele só fica completo com as pessoas que fazem parte da minha história. Será uma honra ter você comigo para dançar, rir e guardar boas lembranças.</p>
+    <div class="arco"><img src="img/foto-2.jpg" alt="Isadora apoiada no corrimão da ponte, de vestido rosa pink e tiara de pérolas" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Onde e quando</h2>
+  <dl>
+    <div class="row"><dt>Data</dt><dd>Sábado, 12 de dezembro de 2026</dd></div>
+    <div class="row"><dt>Horário</dt><dd>20h30</dd></div>
+    <div class="row"><dt>Local</dt><dd>Castelo Forte Edna Ecopark Eventos DF<br>Chácara 9, Conjunto A, Lote 55/57, Colônia Agrícola 26 de Setembro<br>Taguatinga – DF, 72155-000<br><a class="link" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Nap9aLU916hpw7ot8">Abrir no mapa</a></dd></div>
+  </dl>
+</section>
+
+<section id="presenca">
+  <h2>Confirme sua presença</h2>
+  <p class="msg">Sua resposta chega direto no meu WhatsApp.</p>
+  <form id="rsvp">
+    <label>Seu nome
+      <input id="fn" required autocomplete="name" placeholder="Nome e sobrenome">
+    </label>
+    <label>Você vai?
+      <select id="fv"><option>Sim, estarei lá</option><option>Infelizmente não poderei ir</option></select>
+    </label>
+    <label>Quantas pessoas (contando com você)?
+      <select id="fq"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+    </label>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+    <p class="note">Vai abrir o WhatsApp com a mensagem pronta. É só enviar.</p>
+  </form>
+</section>
+
+<footer>
+  <p class="big">Te espero lá!</p>
+  <p>Com carinho, Isadora</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
