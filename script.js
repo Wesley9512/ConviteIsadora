@@ -11,13 +11,14 @@ function tick(){let t=T-new Date();if(t<=0){['d','h','m','s'].forEach(i=>documen
 const v=[Math.floor(t/864e5),Math.floor(t/36e5)%24,Math.floor(t/6e4)%60,Math.floor(t/1e3)%60];['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=v[i]);
 document.getElementById('cdmsg').textContent=v[0]>0?'Faltam '+v[0]+' dias para a nossa festa!':'É hoje! Falta pouquinho!'}
 tick();setInterval(tick,1000);
-let ac,on=false,timer,step=0;
-const N={C:523.25,D:587.33,E:659.25,G:783.99,A:880,c:1046.5,e:1318.5,g:392,a:440,f:349.23};
-const mel=['C','E','G','c','G','E','A','c','e','c','A','E','f','A','c','A','g','D','G','D','E','G','c','G'];
-function note(f,t){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+1.4);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.5)}
-function play(){if(!on)return;note(N[mel[step%mel.length]],ac.currentTime);if(step%4==0)note(N[mel[step%mel.length]]/2,ac.currentTime);step++;timer=setTimeout(play,420)}
-function music(s){try{if(s){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();on=true;play()}else{on=false;clearTimeout(timer)}}catch(e){}
-document.getElementById('mus').textContent=on?'♪':'🔇'}
+let on=false;
+const bg=document.getElementById('bg');
+bg.volume=.6;
+function music(s){
+  if(s){bg.play().then(()=>{on=true;upd()}).catch(()=>{on=false;upd()})}
+  else{bg.pause();on=false;upd()}
+}
+function upd(){document.getElementById('mus').textContent=on?'♪':'🔇'}
 document.getElementById('intro').onclick=function(){this.classList.add('off');music(true)};
 document.getElementById('mus').onclick=()=>music(!on);
 
